@@ -1,1 +1,1 @@
-Welcome to the PrivateEmoji wiki!
+首先,记录所有的想法：[思路记录](https://github.com/aldwen/PrivateEmoji/wiki/%E7%AE%80%E5%8D%95%E7%9A%84%E8%AE%B0%E5%BD%95)
